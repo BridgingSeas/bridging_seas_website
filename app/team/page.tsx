@@ -214,7 +214,7 @@ const branches = [
       {
         name: "Kyuri Kim",
         role: "Chapter Manager",
-        //image: "/people/kyuri.png",
+        image: "/people/anonymous_woman.png",
       },
       {
         name: "Yoobin Park",
