@@ -206,14 +206,15 @@ const branches = [
         role: "Korean Regional Lead",
         image: "/people/yeonjae.jpg",
       },
-      {
-        name: "Soobin Park",
-        role: "Korean Outreach Director",
-        image: "/people/sue.png",
-      },
+      
       { name: "Michelle S Lee", 
         role: "Graphic Design & Marketing Director", 
         image: "/people/michelle.jpeg" 
+      },
+      {
+        name: "Kyuri Kim",
+        role: "Chapter Manager",
+        //image: "/people/kyuri.png",
       },
       {
         name: "Yoobin Park",
